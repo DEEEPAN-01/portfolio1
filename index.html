@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepan | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f2f4f8;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(120deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        /* NAV */
+        nav {
+            background: #111;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 10px 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        section h2 {
+            margin-bottom: 15px;
+            color: #1e3c72;
+        }
+
+        /* SKILLS */
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+        }
+
+        .skills-list div {
+            background: #1e3c72;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        /* PROJECTS */
+        .project {
+            background: #f4f6fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact p {
+            margin-bottom: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Deepan</h1>
+    <p>Aspiring Web Developer | Student</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I am Deepan. I am a student learning web development and interested
+        in creating responsive, user‑friendly websites. I aim to become a
+        professional web developer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>Python</div>
+        <div>Git</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio using HTML and CSS.</p>
+    </div>
+    
+
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p><strong>Degree:</strong> B.Tech (INFORMATION TECHNOLOGY)</p>
+    <p><strong>College:</strong> BANNARI AMMAN INSTITUTE OF TECHNOLOGY</p>
+    <p><strong>Year:</strong> 2024-2028</p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> deepanks.it24@bitsathy.ac.in</p>
+    <p><strong>Phone:</strong> +91 9585829840</p>
+    <p><strong>Location:</strong> India</p>
+</section>
+
+<footer>
+    <p>© 2025 Deepan | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
